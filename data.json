@@ -1,0 +1,236 @@
+[
+  {
+    "nome": "Falcão",
+    "descricao": "Considerado o 'Rei de Roma' e um dos maiores volantes da história, liderou o Inter na conquista de três Campeonatos Brasileiros, um deles de forma invicta (1979). [3, 5, 8]",
+    "periodo_atuacao": "1973-1980",
+    "link": "https://pt.wikipedia.org/wiki/Paulo_Roberto_Falc%C3%A3o"
+  },
+  {
+    "nome": "Fernandão",
+    "descricao": "O 'Eterno Capitão', foi o líder e símbolo da conquista da primeira Libertadores e do Mundial de Clubes em 2006, marcando seu nome na história do clube. [2, 7, 15]",
+    "periodo_atuacao": "2004-2008",
+    "link": "https://pt.wikipedia.org/wiki/Fernand%C3%A3o"
+  },
+  {
+    "nome": "D'Alessandro",
+    "descricao": "Ídolo recente, o argentino foi o maestro do time na conquista da Libertadores de 2010. É o segundo jogador com mais partidas pelo clube e um dos maiores estrangeiros da história do Inter. [1]",
+    "periodo_atuacao": "2008-2020 e 2022",
+    "link": "https://pt.wikipedia.org/wiki/Andr%C3%A9s_D%27Alessandro"
+  },
+  {
+    "nome": "Elías Figueroa",
+    "descricao": "Zagueiro chileno, 'Dom Elías' foi um pilar da defesa colorada nos anos 70, conquistando dois Campeonatos Brasileiros. É famoso pelo 'Gol Iluminado' na final de 1975. [4, 5, 6]",
+    "periodo_atuacao": "1972-1976",
+    "link": "https://pt.wikipedia.org/wiki/El%C3%ADas_Figueroa"
+  },
+  {
+    "nome": "Carlitos",
+    "descricao": "O maior artilheiro da história do Sport Club Internacional, com 485 gols. Liderou o lendário 'Rolo Compressor' na década de 1940. [1, 10, 11]",
+    "periodo_atuacao": "1938-1951",
+    "link": "https://pt.wikipedia.org/wiki/Carlitos_(futebolista)"
+  },
+  {
+    "nome": "Valdomiro",
+    "descricao": "Ponta-direita e jogador com mais partidas pelo clube (mais de 800 jogos). Peça fundamental na era de ouro dos anos 70, conquistando três títulos brasileiros. [2, 12, 13]",
+    "periodo_atuacao": "1968-1979 e 1982",
+    "link": "https://pt.wikipedia.org/wiki/Valdomiro_Vaz_Franco"
+  },
+  {
+    "nome": "Tesourinha",
+    "descricao": "Um dos maiores pontas da história do futebol brasileiro e peça chave do 'Rolo Compressor' nos anos 40, ao lado de Carlitos. [14, 15, 16]",
+    "periodo_atuacao": "1939-1949",
+    "link": "https://pt.wikipedia.org/wiki/Tesourinha"
+  },
+  {
+    "nome": "Manga",
+    "descricao": "Goleiro icônico, conhecido pela segurança e por suas defesas espetaculares. Foi bicampeão brasileiro com o Inter em 1975 e 1976. [17, 18, 19]",
+    "periodo_atuacao": "1974-1976",
+    "link": "https://pt.wikipedia.org/wiki/Manga_(goleiro)"
+  },
+  {
+    "nome": "Ruben Paz",
+    "descricao": "Maestro uruguaio que encantou o Beira-Rio nos anos 80 com sua técnica refinada, passes e gols. Foi eleito o melhor jogador do Campeonato Brasileiro de 1988. [20, 21, 22]",
+    "periodo_atuacao": "1982-1986",
+    "link": "https://pt.wikipedia.org/wiki/Ruben_Paz"
+  },
+  {
+    "nome": "Índio",
+    "descricao": "Zagueiro-artilheiro, tornou-se um dos maiores defensores da história do clube. Conquistou a Libertadores e o Mundial de 2006, além da Libertadores de 2010. [23, 24, 25]",
+    "periodo_atuacao": "2005-2014",
+    "link": "https://pt.wikipedia.org/wiki/%C3%8Dndio_(futebolista)"
+  },
+  {
+    "nome": "Tinga",
+    "descricao": "Volante de grande identificação com a torcida, foi herói na conquista da Libertadores de 2006, marcando o gol do título. Retornou para vencer o bicampeonato em 2010. [26, 27, 28]",
+    "periodo_atuacao": "1999-2000, 2005-2006 e 2010-2012",
+    "link": "https://pt.wikipedia.org/wiki/Tinga_(futebolista)"
+  },
+  {
+    "nome": "Nilmar",
+    "descricao": "Atacante de velocidade e técnica apurada, foi protagonista na inédita conquista da Copa Sul-Americana de 2008, sendo o artilheiro da competição. [29, 30, 31]",
+    "periodo_atuacao": "2002-2004, 2007-2009 e 2014-2015",
+    "link": "https://pt.wikipedia.org/wiki/Nilmar"
+  },
+  {
+    "nome": "Rafael Sobis",
+    "descricao": "Atacante decisivo, marcou os dois gols no primeiro jogo da final da Libertadores de 2006. Teve papel fundamental também no bicampeonato de 2010. [32, 33, 34]",
+    "periodo_atuacao": "2004-2006, 2010-2011 e 2019-2020",
+    "link": "https://pt.wikipedia.org/wiki/Rafael_S%C3%B3bis"
+  },
+  {
+    "nome": "Gamarra",
+    "descricao": "Zagueiro paraguaio de classe mundial, famoso pela técnica limpa e por cometer poucas faltas. Teve uma passagem marcante pelo Inter antes de brilhar na Europa. [35, 36, 37]",
+    "periodo_atuacao": "1995-1997",
+    "link": "https://pt.wikipedia.org/wiki/Carlos_Gamarra"
+  },
+  {
+    "nome": "Iarley",
+    "descricao": "Atacante decisivo na conquista do Mundial de Clubes FIFA em 2006 e da Recopa Sul-Americana de 2007.",
+    "periodo_atuacao": "2005-2008",
+    "link": "https://pt.wikipedia.org/wiki/Iarley"
+  },
+  {
+    "nome": "Clemer",
+    "descricao": "Goleiro e capitão nas maiores conquistas do clube, incluindo a Libertadores e o Mundial de 2006.",
+    "periodo_atuacao": "2002-2009",
+    "link": "https://pt.wikipedia.org/wiki/Clemer"
+  },
+  {
+    "nome": "Guiñazu",
+    "descricao": "Volante com raça e liderança, fundamental nas conquistas da Sul-Americana 2008 e Libertadores 2010.",
+    "periodo_atuacao": "2007-2012",
+    "link": "https://pt.wikipedia.org/wiki/Pablo_Guiñazú"
+  },
+  {
+    "nome": "Alex",
+    "descricao": "Meia de grande técnica e gols importantes, participou das campanhas vitoriosas de 2008 (Sul-Americana) e 2010 (Libertadores).",
+    "periodo_atuacao": "2004-2009 e 2013-2016",
+    "link": "https://pt.wikipedia.org/wiki/Alex_(futebolista_brasileiro)"
+  },
+  {
+    "nome": "Ceará",
+    "descricao": "Lateral-direito titular na campanha da Copa Libertadores e do Mundial de Clubes em 2006.",
+    "periodo_atuacao": "2006-2007 e 2012-2013",
+    "link": "https://pt.wikipedia.org/wiki/Ceará_(futebolista)"
+  },
+  {
+    "nome": "Bolívar",
+    "descricao": "Zagueiro e capitão, bicampeão da Libertadores (2006 e 2010) e vencedor do Mundial de Clubes 2006.",
+    "periodo_atuacao": "2003-2006 e 2008-2013",
+    "link": "https://pt.wikipedia.org/wiki/Bolívar_(futebolista)"
+  },
+  {
+    "nome": "Adriano Gabiru",
+    "descricao": "Herói do título mundial de 2006, marcando o gol decisivo contra o Barcelona.",
+    "periodo_atuacao": "2006",
+    "link": "https://pt.wikipedia.org/wiki/Adriano_Gabiru"
+  },
+  {
+    "nome": "Claudio Taffarel",
+    "descricao": "Goleiro que fez história na década de 80 e início de 90, campeão da Copa do Brasil 1992.",
+    "periodo_atuacao": "1985-1990",
+    "link": "https://pt.wikipedia.org/wiki/Claudio_Taffarel"
+  },
+  {
+    "nome": "Escurinho",
+    "descricao": "Atacante e um dos grandes nomes da década de 70, tetracampeão gaúcho e campeão brasileiro 1975 e 1976.",
+    "periodo_atuacao": "1970-1977",
+    "link": "https://pt.wikipedia.org/wiki/Escurinho"
+  },
+  {
+    "nome": "Claudiomiro",
+    "descricao": "Atacante histórico, marcou o gol mil do Beira-Rio. Campeão brasileiro (1975 e 1976).",
+    "periodo_atuacao": "1967-1974 e 1979",
+    "link": "https://pt.wikipedia.org/wiki/Claudiomiro"
+  },
+  {
+    "nome": "Larry",
+    "descricao": "Maior artilheiro da história do Inter no clássico Gre-Nal, ídolo da década de 50, conquistando diversos Campeonatos Gaúchos.",
+    "periodo_atuacao": "1954-1961",
+    "link": "https://pt.wikipedia.org/wiki/Larry_Pinto_de_Abreu"
+  },
+  {
+    "nome": "Chico",
+    "descricao": "Goleiro da lendária equipe do Rolo Compressor, pentacampeão gaúcho (1940-1945).",
+    "periodo_atuacao": "1942-1950",
+    "link": "https://pt.wikipedia.org/wiki/Chico_(futebolista)"
+  },
+  {
+    "nome": "Leandro Damião",
+    "descricao": "Atacante de destaque na conquista da Copa Libertadores 2010 e da Recopa Sul-Americana 2011.",
+    "periodo_atuacao": "2009-2013 e 2017-2018",
+    "link": "https://pt.wikipedia.org/wiki/Leandro_Damião"
+  },
+  {
+    "nome": "Luiz Adriano",
+    "descricao": "Jovem promessa que integrou o elenco campeão da Libertadores e Mundial de 2006.",
+    "periodo_atuacao": "2006-2007 e 2023-Presente",
+    "link": "https://pt.wikipedia.org/wiki/Luiz_Adriano"
+  },
+  {
+    "nome": "Benítez",
+    "descricao": "Lateral-esquerdo campeão do Mundial de 2006 e da Libertadores 2010, conhecido por sua garra.",
+    "periodo_atuacao": "2005-2007",
+    "link": "https://pt.wikipedia.org/wiki/Édinho_do_Nascimento"
+  },
+  {
+    "nome": "Airton",
+    "descricao": "Volante essencial nas conquistas da Copa Sul-Americana 2008 e Copa Suruga Bank 2009.",
+    "periodo_atuacao": "2008-2012",
+    "link": "https://pt.wikipedia.org/wiki/Airton_Ribeiro_dos_Santos"
+  },
+  {
+    "nome": "Jair",
+    "descricao": "Meia armador, peça chave no bicampeonato brasileiro de 1975 e 1976.",
+    "periodo_atuacao": "1974-1977",
+    "link": "https://pt.wikipedia.org/wiki/Jair_Gonçalves"
+  },
+  {
+    "nome": "Juan",
+    "descricao": "Zagueiro consistente, campeão da Libertadores 2010, da Recopa 2011 e de inúmeros Gaúchos.",
+    "periodo_atuacao": "2012-2015",
+    "link": "https://pt.wikipedia.org/wiki/Juan_(futebolista)"
+  },
+  {
+    "nome": "Mauro Galvão",
+    "descricao": "Zagueiro de classe e liderança, capitão na conquista da Copa do Brasil em 1992.",
+    "periodo_atuacao": "1990-1992",
+    "link": "https://pt.wikipedia.org/wiki/Mauro_Galvão"
+  },
+  {
+    "nome": "Sandro",
+    "descricao": "Volante campeão da Libertadores 2010 e peça fundamental no meio-campo colorado.",
+    "periodo_atuacao": "2008-2010",
+    "link": "https://pt.wikipedia.org/wiki/Sandro_Raniere"
+  },
+  {
+    "nome": "Pinga",
+    "descricao": "Atacante da década de 50, grande goleador e multicampeão gaúcho pelo clube.",
+    "periodo_atuacao": "1953-1953",
+    "link": "https://pt.wikipedia.org/wiki/Pinga_(futebolista)"
+  },
+  {
+    "nome": "Gato Fernández",
+    "descricao": "Goleiro paraguaio que defendeu o Inter no final dos anos 80, participando do título da Copa do Brasil 1992.",
+    "periodo_atuacao": "1991",
+    "link": "https://pt.wikipedia.org/wiki/Roberto_Fernández_(futebolista)"
+  },
+  {
+    "nome": "Júlio César",
+    "descricao": "Meia versátil, conhecido como 'Uri Geller', campeão brasileiro em 1979 (invicto).",
+    "periodo_atuacao": "1979-1980",
+    "link": "https://pt.wikipedia.org/wiki/Júlio_César_(futebolista_carioca)"
+  },
+  {
+    "nome": "Lula",
+    "descricao": "Lateral-direito da geração de ouro dos anos 70, tricampeão brasileiro (1975, 1976 e 1979).",
+    "periodo_atuacao": "1970-1979",
+    "link": "https://pt.wikipedia.org/wiki/Lula_(futebolista)"
+  },
+  {
+    "nome": "Jeriel",
+    "descricao": "Zagueiro uruguaio importante, campeão brasileiro invicto em 1979.",
+    "periodo_atuacao": "1979-1979",
+    "link": "https://pt.wikipedia.org/wiki/Jeriel_Porto"
+  }
+]
